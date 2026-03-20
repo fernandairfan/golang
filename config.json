@@ -1,0 +1,17 @@
+{
+  "bot_token": "CHANGE_ME",
+  "admin_ids": [
+    0
+  ],
+  "nama_store": "FANSSTOREVPN",
+  "group_id": -1000000000000,
+  "port": 6969,
+  "data_qris": "PASTE_STATIC_QRIS_HERE",
+  "payment": {
+    "base_url": "https://gopay.autoftbot.com/api/backend",
+    "merchant_id": "G340088710",
+    "token": "SET_IN_FILE_FOR_USER"
+  },
+  "poll_interval_seconds": 15,
+  "deposit_expiry_minutes": 5
+}
